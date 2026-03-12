@@ -13,7 +13,7 @@
 }
 
 .b-img {
-  background-image: url("/build/assets/images/offer_2\ Background\ Removed.png");
+  background-image: url("images/offer_2\ Background\ Removed.png");
   background-position: right center;
   background-size: calc(60%);
   background-repeat: no-repeat;
