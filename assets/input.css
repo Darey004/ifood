@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.color {
+  background: radial-gradient(rgb(253, 17, 17), rgb(148, 0, 0));
+}
+.color-b {
+  background: radial-gradient(#14664a, #24b383, #62d9b1);
+}
+.b-color {
+  background-color: rgb(255, 255, 168);
+}
+
+.b-img {
+  background-image: url("/build/assets/images/offer_2\ Background\ Removed.png");
+  background-position: right center;
+  background-size: calc(60%);
+  background-repeat: no-repeat;
+}
+
+.ani {
+  animation: ani 2s 0.1s 0s ease;
+}
+
+@keyframes ani {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.height {
+  height: 28rem;
+}
+
+.con {
+  height: 7px;
+}
